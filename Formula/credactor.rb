@@ -3,8 +3,8 @@ class Credactor < Formula
 
   desc "Scan and redact hardcoded credentials in source trees"
   homepage "https://github.com/rxb06/credactor"
-  url "https://files.pythonhosted.org/packages/e9/49/eb4eaecdaab99d5c1653ff7d96e9ac20d43e628493a0f41dca8e8952c2b0/credactor-2.7.5.tar.gz"
-  sha256 "16b13bdc442aac62b7eb1648817d1f95a750d7ef35b91397e0c8db37cc534ba7"
+  url "https://files.pythonhosted.org/packages/00/71/7cc17fbdd3a1d2a9c79d04fc313a681f2864f47e6533e68a9263f97c817d/credactor-2.8.0.tar.gz"
+  sha256 "786164f69244cb775f5157f22a66867e2faab57ba71950e08af1da4c25eae823"
   license "Apache-2.0"
 
   # Explicit rather than guessed, so the daily autobump workflow keeps
@@ -22,8 +22,8 @@ class Credactor < Formula
   # [encoding] extra: without it, non-UTF-8 files are read as Latin-1 and their
   # secrets can be missed (Credactor warns, but the finding is still lost).
   resource "charset-normalizer" do
-    url "https://files.pythonhosted.org/packages/33/1c/f41d4e74c28ab327ff3acd36053f7ea506c55872d7a90b0fa71aa3ab0c89/charset_normalizer-3.5.2.tar.gz"
-    sha256 "39de2a259fc954455c57274dc94c79d5842774e1247a016aff30bc0efed0f4ef"
+    url "https://files.pythonhosted.org/packages/c2/c3/cae6d3bdefd96a941ffc247c714ac4babc488a69012e11c058f6c17c6c47/charset_normalizer-3.5.3.tar.gz"
+    sha256 "a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff"
   end
 
   def install
